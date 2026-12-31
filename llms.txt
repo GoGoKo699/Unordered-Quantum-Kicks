@@ -1,0 +1,13 @@
+# What a count of quantum kicks can correct
+
+A detector identifies every unitary kick suffered by a stored quantum state but loses the order. Which part of the state can a receiver recover from the counts and the final system?
+
+For independent identically distributed kicks from any finite unitary alphabet, correcting the observed counts leaves a channel exponentially close to averaging over the closed commutator subgroup, even with the counts retained.
+
+Scope. Finite d, fixed nonzero symbol probabilities, no intervention during the random train, full histogram and final system available. No uniform spectral gap across alphabets.
+
+- Read [the overview](README.md) for the physical task.
+- Start with [Removing the known order-independent action](science/model.md) for conventions and the first reduction.
+- Use [Why losing the order gives a twirl](science/proof.md) for the rest of the derivation.
+- Follow [the study path](learning/README.md) for the educational source and milestones.
+- Check [attribution](references/README.md) and [finite verification](verification/README.md) before reusing a result.
